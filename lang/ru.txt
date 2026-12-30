@@ -7,7 +7,7 @@
 %s (%d looks)	%s (%d видов)
 %s could not be read	Не удалось прочитать %s
 %s could not be written	Не удалось записать %s
-%s is ViceHook's key now: RB + d-pad right opens ViceMenu	Теперь клавиша ViceHook: %s. RB + d-pad вправо открывает ViceMenu
+%s is ViceHook's key now: d-pad down + Y/Triangle opens ViceMenu	Теперь клавиша ViceHook: %s. d-pad вниз + Y/Треугольник открывает ViceMenu
 %s, second key: %s	%s, вторая клавиша: %s
 %s: %s	%s: %s
 %s: %s; press another key (Esc cancels)	%s: %s; нажми другую клавишу (Esc: отмена)
@@ -328,7 +328,7 @@ Vehicle repaired	Машина починена
 Vehicles	Машины
 Very low	Очень низкий
 ViceHook %d.%d.%d can't run this ViceMenu: see ViceHook.log	ViceHook %d.%d.%d не запустит этот ViceMenu: см. ViceHook.log
-ViceHook %d.%d.%d loaded: %s (or RB + d-pad right) opens ViceMenu	ViceHook %d.%d.%d загружен: %s (или RB + d-pad вправо) открывает ViceMenu
+ViceHook %d.%d.%d loaded: %s (or d-pad down + Y/Triangle) opens ViceMenu	ViceHook %d.%d.%d загружен: %s (или d-pad вниз + Y/Треугольник) открывает ViceMenu
 ViceMenu	ViceMenu
 ViceMenu is off: another ViceHook is running	ViceMenu выключен: работает другой ViceHook
 ViceMenu.ini: %d values not understood, left at their defaults	ViceMenu.ini: %d значений не понято, оставлены по умолчанию

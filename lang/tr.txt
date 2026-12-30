@@ -7,7 +7,7 @@
 %s (%d looks)	%s (%d görünüm)
 %s could not be read	%s okunamadı
 %s could not be written	%s yazılamadı
-%s is ViceHook's key now: RB + d-pad right opens ViceMenu	%s artık ViceHook'ta: menü RB + yön sağ
+%s is ViceHook's key now: d-pad down + Y/Triangle opens ViceMenu	%s artık ViceHook'ta: menü yön aşağı + Y/Üçgen
 %s, second key: %s	%s, ikinci tuş: %s
 %s: %s	%s: %s
 %s: %s; press another key (Esc cancels)	%s: %s; başka tuş seç (Esc: iptal)
@@ -328,7 +328,7 @@ Vehicle repaired	Araç onarıldı
 Vehicles	Araçlar
 Very low	Çok düşük
 ViceHook %d.%d.%d can't run this ViceMenu: see ViceHook.log	ViceHook %d.%d.%d uyumsuz (ViceHook.log)
-ViceHook %d.%d.%d loaded: %s (or RB + d-pad right) opens ViceMenu	ViceHook %d.%d.%d hazır: %s / RB+d-pad sağ
+ViceHook %d.%d.%d loaded: %s (or d-pad down + Y/Triangle) opens ViceMenu	ViceHook %d.%d.%d hazır: %s / d-pad aşağı+Y/Üçgen
 ViceMenu	ViceMenu
 ViceMenu is off: another ViceHook is running	ViceMenu kapalı: başka bir ViceHook çalışıyor
 ViceMenu.ini: %d values not understood, left at their defaults	ViceMenu.ini: %d değer anlaşılmadı, varsayılanda kaldı

@@ -258,9 +258,11 @@ int main() {
             const int lbA = padBit(VK_GAMEPAD_LEFT_SHOULDER) | padBit(VK_GAMEPAD_A);
             const int rbRight = padBit(VK_GAMEPAD_RIGHT_SHOULDER) | padBit(VK_GAMEPAD_DPAD_RIGHT);
             check(k.setHotkey("Speed boost", 0, &why, 0, lbA) && !k.setHotkey("Weather", 0, &why, 0, padBit(VK_GAMEPAD_A)) &&
-                      why == "hold two or more buttons" && !k.setHotkey("Weather", 0, &why, 0, rbRight | padBit(VK_GAMEPAD_A)) &&
-                      why == "RB + d-pad right opens the menu" && !k.setHotkey("Weather", 0, &why, 0, lbA),
+                      why == "hold two or more buttons" && !k.setHotkey("Weather", 0, &why, 0, padOpen() | padBit(VK_GAMEPAD_A)) &&
+                      why == "d-pad down + Y/Triangle opens the menu" && !k.setHotkey("Weather", 0, &why, 0, lbA),
                   "pad combos: LB+A taken once; one button and the open combo refused");
+            check(padOpen() == (padBit(VK_GAMEPAD_DPAD_DOWN) | padBit(VK_GAMEPAD_Y)) && k.setHotkey("Weather", 0, &why, 0, rbRight),
+                  "pad combos: d-pad down + Y opens the menu, and RB + d-pad right is free for a hotkey");
             Ini written;
             k.write(written);
             Bindings again;

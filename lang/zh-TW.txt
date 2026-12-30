@@ -7,7 +7,7 @@
 %s (%d looks)	%s（%d 種外觀）
 %s could not be read	無法讀取 %s
 %s could not be written	無法寫入 %s
-%s is ViceHook's key now: RB + d-pad right opens ViceMenu	%s 現在是 ViceHook 的按鍵：RB + 十字鍵右 開啟 ViceMenu
+%s is ViceHook's key now: d-pad down + Y/Triangle opens ViceMenu	%s 現在是 ViceHook 的按鍵：十字鍵下 + Y/三角 開啟 ViceMenu
 %s, second key: %s	%s，第二個按鍵：%s
 %s: %s	%s：%s
 %s: %s; press another key (Esc cancels)	%s：%s；請按另一個鍵（Esc 取消）
@@ -328,7 +328,7 @@ Vehicle repaired	載具已修復
 Vehicles	載具
 Very low	極低
 ViceHook %d.%d.%d can't run this ViceMenu: see ViceHook.log	ViceHook %d.%d.%d 無法執行此 ViceMenu：請見 ViceHook.log
-ViceHook %d.%d.%d loaded: %s (or RB + d-pad right) opens ViceMenu	ViceHook %d.%d.%d 已載入：%s（或 RB + 十字鍵右）開啟 ViceMenu
+ViceHook %d.%d.%d loaded: %s (or d-pad down + Y/Triangle) opens ViceMenu	ViceHook %d.%d.%d 已載入：%s（或 十字鍵下 + Y/三角）開啟 ViceMenu
 ViceMenu	ViceMenu
 ViceMenu is off: another ViceHook is running	ViceMenu 已關閉：正在執行另一個 ViceHook
 ViceMenu.ini: %d values not understood, left at their defaults	ViceMenu.ini：有 %d 個值無法辨識，已保留預設值

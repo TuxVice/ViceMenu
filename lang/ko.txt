@@ -7,7 +7,7 @@
 %s (%d looks)	%s (외형 %d개)
 %s could not be read	%s을(를) 읽을 수 없습니다
 %s could not be written	%s을(를) 쓸 수 없습니다
-%s is ViceHook's key now: RB + d-pad right opens ViceMenu	%s이(가) 이제 ViceHook 키입니다: RB + 방향키 오른쪽으로 ViceMenu 열기
+%s is ViceHook's key now: d-pad down + Y/Triangle opens ViceMenu	%s이(가) 이제 ViceHook 키입니다: 방향키 아래 + Y/세모으로 ViceMenu 열기
 %s, second key: %s	%s, 두 번째 키: %s
 %s: %s	%s: %s
 %s: %s; press another key (Esc cancels)	%s: %s; 다른 키를 누르세요 (Esc로 취소)
@@ -328,7 +328,7 @@ Vehicle repaired	차량을 수리했습니다
 Vehicles	차량
 Very low	매우 낮음
 ViceHook %d.%d.%d can't run this ViceMenu: see ViceHook.log	ViceHook %d.%d.%d에서는 이 ViceMenu를 실행할 수 없습니다: ViceHook.log를 보세요
-ViceHook %d.%d.%d loaded: %s (or RB + d-pad right) opens ViceMenu	ViceHook %d.%d.%d 로드됨: %s (또는 RB + 방향키 오른쪽)로 ViceMenu 열기
+ViceHook %d.%d.%d loaded: %s (or d-pad down + Y/Triangle) opens ViceMenu	ViceHook %d.%d.%d 로드됨: %s (또는 방향키 아래 + Y/세모)로 ViceMenu 열기
 ViceMenu	ViceMenu
 ViceMenu is off: another ViceHook is running	ViceMenu 꺼짐: 다른 ViceHook이 실행 중입니다
 ViceMenu.ini: %d values not understood, left at their defaults	ViceMenu.ini: 값 %d개를 이해하지 못해 기본값으로 두었습니다

@@ -4,7 +4,7 @@
 // 5 or Enter selects, 0 or Backspace goes back; while it is open those keys
 // don't reach the game. The Keys page (or ViceMenu.ini's [keys]) changes them,
 // and gives any toggle or action a hotkey that works while the menu is closed.
-// On a pad, RB + d-pad right opens it; the d-pad moves and changes values, A
+// On a pad, d-pad down + Y opens it; the d-pad moves and changes values, A
 // selects, B goes back, and those buttons don't reach the game while it is open.
 // Toggles are re-applied while on, because the game's own scripts set the same
 // state back. Settings, positions, keys, hotkeys, favourites and the garage are
@@ -2656,7 +2656,7 @@ Key padKey(DWORD vk) {
     }
 }
 
-bool g_rbHeld;
+bool g_yFavourite;  // Y is down for Favourite, which it does when let go unless it opened or closed the menu with the d-pad
 
 bool searching() { return g_open && g_stack.back() == SEARCH_P; }
 bool naming() { return g_open && g_stack.back() == NAME_P; }
@@ -2723,7 +2723,6 @@ void onKey(DWORD vk, WORD, BYTE, BOOL, BOOL, BOOL, BOOL isUpNow) {
     // Lua mods see every key (vh.key_down); vh.on_key only those the menu isn't using.
     g_lua.key(static_cast<int>(vk), !isUpNow, mine && (g_open || g_capture.active || searching() || naming()));
     if (!isUpNow && !mine) return;  // another owner is over the menu: its keys aren't the menu's
-    if (vk == VK_GAMEPAD_RIGHT_SHOULDER) g_rbHeld = !isUpNow;
     if (vk == VK_SHIFT || vk == VK_LSHIFT || vk == VK_RSHIFT) g_shift = !isUpNow;
     int v = static_cast<int>(vk);
     const int mod = vk == VK_CONTROL || vk == VK_LCONTROL || vk == VK_RCONTROL ? vm::CH_CTRL
@@ -2735,6 +2734,7 @@ void onKey(DWORD vk, WORD, BYTE, BOOL, BOOL, BOOL, BOOL isUpNow) {
     if (isUpNow) {
         g_menuDown.erase(v);
         if (Key k = g_bind.menuKey(v) ? g_bind.menuKey(v) : padKey(vk)) g_held[k] = 0;
+        if (vk == VK_GAMEPAD_Y && g_yFavourite) g_yFavourite = false, g_pressed[K_FAV] += mine;
         return;
     }
     noteNumLock(vk);
@@ -2770,7 +2770,15 @@ void onKey(DWORD vk, WORD, BYTE, BOOL, BOOL, BOOL, BOOL isUpNow) {
     if (r.hot) return g_hotPressed.push_back({v, "", g_mods});
     if (!g_open && r.menuKey == K_NONE && g_lua.bound(v)) return g_hotPressed.push_back({v, ""});  // a Lua mod's key
     Key k = r.menuKey ? r.menuKey : padKey(vk);
-    if (k == K_RIGHT && vk == VK_GAMEPAD_DPAD_RIGHT && g_rbHeld) k = K_OPEN;  // RB + d-pad right
+    // d-pad down + Y, in either order: the second button opens or closes the menu. what the first did on its own stops
+    // there, so a held d-pad doesn't go on stepping down
+    if ((vk == VK_GAMEPAD_DPAD_DOWN || vk == VK_GAMEPAD_Y) && (g_padHeld & vm::padOpen()) == vm::padOpen()) {
+        k = K_OPEN;
+        g_held[K_DOWN] = 0, g_yFavourite = false;
+    } else if (vk == VK_GAMEPAD_Y && k == K_FAV) {
+        g_yFavourite = true;  // Favourite on the let-go: Y may be the start of d-pad down + Y
+        return;
+    }
     if (k == K_NONE) return;
     g_held[k] = 1;
     g_pressed[k]++;
@@ -3507,7 +3515,7 @@ void scriptMain() {
         }, nullptr);
     }
     uint32_t v = getHookVersion();
-    notifyf("ViceHook %d.%d.%d loaded: %s (or RB + d-pad right) opens ViceMenu", v >> 16, (v >> 8) & 0xFF, v & 0xFF,
+    notifyf("ViceHook %d.%d.%d loaded: %s (or d-pad down + Y/Triangle) opens ViceMenu", v >> 16, (v >> 8) & 0xFF, v & 0xFF,
             keyLabel(K_OPEN).c_str());
     if (g_iniBad) notifyf("ViceMenu.ini: %d values not understood, left at their defaults", g_iniBad);
     // Insert unloads the plugins: the Lua mods put the game back first (vh.on_unload), as on Reload Lua mods. The menu's

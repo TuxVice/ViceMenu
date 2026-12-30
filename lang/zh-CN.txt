@@ -228,7 +228,7 @@ Automatic	自动
 Check for a new version at start	启动时检查新版本
 ON	开
 OFF	关
-ViceHook %d.%d.%d loaded: %s (or RB + d-pad right) opens ViceMenu	ViceHook %d.%d.%d 已加载：按 %s（或 RB + 十字键右）打开 ViceMenu
+ViceHook %d.%d.%d loaded: %s (or d-pad down + Y/Triangle) opens ViceMenu	ViceHook %d.%d.%d 已加载：按 %s（或 十字键下 + Y/三角）打开 ViceMenu
 ViceHook %d.%d.%d can't run this ViceMenu: see ViceHook.log	ViceHook %d.%d.%d 无法运行此 ViceMenu：详见 ViceHook.log
 Get ViceHook from github.com/0x000NULL/vicehook/releases	请从 github.com/0x000NULL/vicehook/releases 获取 ViceHook
 It doesn't have what ViceMenu needs: see its log	它缺少 ViceMenu 需要的功能：详见它的日志
@@ -264,7 +264,7 @@ Press a key for: %s	请按一个键：%s
 Esc cancels	Esc 取消
 Delete removes it, Esc cancels	Delete 移除，Esc 取消
 Not changed	未更改
-%s is ViceHook's key now: RB + d-pad right opens ViceMenu	%s 现在是 ViceHook 的按键：RB + 十字键右可打开 ViceMenu
+%s is ViceHook's key now: d-pad down + Y/Triangle opens ViceMenu	%s 现在是 ViceHook 的按键：十字键下 + Y/三角可打开 ViceMenu
 Pick another key for Open / close on the Keys page	请在按键页面为“打开 / 关闭”选择另一个键
 NumLock is off: the Num keys act as arrows	NumLock 已关闭：小键盘按键相当于方向键
 Turn it on, or use arrows, Enter, Backspace	请打开它，或使用方向键、Enter、Backspace

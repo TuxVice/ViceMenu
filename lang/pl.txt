@@ -7,7 +7,7 @@
 %s (%d looks)	%s (%d wyglądów)
 %s could not be read	Nie można odczytać %s
 %s could not be written	Nie można zapisać %s
-%s is ViceHook's key now: RB + d-pad right opens ViceMenu	Teraz %s to klawisz ViceHook: RB + d-pad w prawo otwiera ViceMenu
+%s is ViceHook's key now: d-pad down + Y/Triangle opens ViceMenu	Teraz %s to klawisz ViceHook: d-pad w dół + Y/Trójkąt otwiera ViceMenu
 %s, second key: %s	%s, drugi klawisz: %s
 %s: %s	%s: %s
 %s: %s; press another key (Esc cancels)	%s: %s; naciśnij inny klawisz (Esc anuluje)
@@ -328,7 +328,7 @@ Vehicle repaired	Pojazd naprawiony
 Vehicles	Pojazdy
 Very low	Bardzo niski
 ViceHook %d.%d.%d can't run this ViceMenu: see ViceHook.log	ViceHook %d.%d.%d nie uruchomi tego ViceMenu: zobacz ViceHook.log
-ViceHook %d.%d.%d loaded: %s (or RB + d-pad right) opens ViceMenu	ViceHook %d.%d.%d wczytany: %s (lub RB + d-pad w prawo) otwiera ViceMenu
+ViceHook %d.%d.%d loaded: %s (or d-pad down + Y/Triangle) opens ViceMenu	ViceHook %d.%d.%d wczytany: %s (lub d-pad w dół + Y/Trójkąt) otwiera ViceMenu
 ViceMenu	ViceMenu
 ViceMenu is off: another ViceHook is running	ViceMenu jest wyłączone: działa inny ViceHook
 ViceMenu.ini: %d values not understood, left at their defaults	ViceMenu.ini: %d wartości niezrozumiałych, zostały domyślne

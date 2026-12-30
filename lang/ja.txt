@@ -7,7 +7,7 @@
 %s (%d looks)	%s（外見 %d 種）
 %s could not be read	%s を読み込めませんでした
 %s could not be written	%s を書き込めませんでした
-%s is ViceHook's key now: RB + d-pad right opens ViceMenu	%s は ViceHook のキーになりました：RB + 十字キー右で ViceMenu を開く
+%s is ViceHook's key now: d-pad down + Y/Triangle opens ViceMenu	%s は ViceHook のキーになりました：十字キー下 + Y/三角で ViceMenu を開く
 %s, second key: %s	%s、2つ目のキー：%s
 %s: %s	%s：%s
 %s: %s; press another key (Esc cancels)	%s：%s；別のキーを押してください（Esc でキャンセル）
@@ -328,7 +328,7 @@ Vehicle repaired	車両を修理しました
 Vehicles	車両
 Very low	極低
 ViceHook %d.%d.%d can't run this ViceMenu: see ViceHook.log	ViceHook %d.%d.%d ではこの ViceMenu を実行できません：ViceHook.log を確認してください
-ViceHook %d.%d.%d loaded: %s (or RB + d-pad right) opens ViceMenu	ViceHook %d.%d.%d を読み込みました：%s（または RB + 十字キー右）で ViceMenu を開く
+ViceHook %d.%d.%d loaded: %s (or d-pad down + Y/Triangle) opens ViceMenu	ViceHook %d.%d.%d を読み込みました：%s（または 十字キー下 + Y/三角）で ViceMenu を開く
 ViceMenu	ViceMenu
 ViceMenu is off: another ViceHook is running	ViceMenu はオフです：別の ViceHook が動作中です
 ViceMenu.ini: %d values not understood, left at their defaults	ViceMenu.ini：%d 個の値を認識できず、初期値のままです
