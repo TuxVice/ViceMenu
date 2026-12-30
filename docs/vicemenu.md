@@ -8,7 +8,7 @@ This guide covers the parts that are the same everywhere, and those that differ 
 
 | Action | Keyboard | Controller |
 | --- | --- | --- |
-| Open or close | F4 | RB + d-pad right |
+| Open or close | F4 | D-pad down + Y (Triangle on PlayStation), in either order |
 | Up and down | Num 8 and Num 2, or the arrow keys | D-pad |
 | Change a value | Num 4 and Num 6, or the arrow keys | D-pad left and right |
 | Select | Num 5 or Enter | A |
