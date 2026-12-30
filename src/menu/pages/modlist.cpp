@@ -22,7 +22,7 @@ std::atomic<int> g_modJobs{0};
 
 void modNote(const std::string& s, bool lua = false, bool plugins = false) {
     std::lock_guard<std::mutex> l(g_modJobLock);
-    g_modJobNotes.push_back(s);
+    if (!s.empty()) g_modJobNotes.push_back(s);  // "" only asks for a reload: no empty notification
     g_modJobLua |= lua, g_modJobPlugins |= plugins;
 }
 
