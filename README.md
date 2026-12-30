@@ -47,8 +47,7 @@ ViceLua can stay installed. With `ViceMenu.so` loaded it stands aside, and ViceM
 - The plugin is `ViceMenu.so`, and its files (`ViceMenu.ini`, `ViceMenu.theme`, `scripts/`, saved props) sit beside
   it in `plugins/`.
 - Rows that rest on ViceHook exports that are still stubs on Linux are hidden or say so: gravity, the story tools,
-  the cash cheat, save backups and the update check. The garage keeps a vehicle's looks but not the parts only
-  ViceHook's part catalogue can read. See ViceHook's `docs/STATUS.md`.
+  the cash cheat, save backups and the update check. See ViceHook's `docs/STATUS.md`.
 - The Mods page installs Lua mod zips and packages whose `asi/` folder holds `.so` plugins. It refuses a package with
   Windows plugins (`.asi`, `.dll`) or with game data, which ViceHook for Linux can't rebuild. Removed mods go to the
   desktop's trash.

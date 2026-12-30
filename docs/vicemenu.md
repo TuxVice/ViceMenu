@@ -103,6 +103,5 @@ are missing:
 - save backups and the hold on the game's saves while you are another model; ViceMenu asks before your first model
   change instead
 - ViceHook's own update check
-- vehicle parts only ViceHook's part catalogue can read, so the garage keeps a vehicle's looks but not those parts
 
 The mouse (clicks, the wheel and the pointer) has not been tried in game under PengVIn yet.
