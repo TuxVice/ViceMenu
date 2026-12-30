@@ -1,0 +1,55 @@
+name: PR lint
+
+# the title becomes the merge's commit: conventional, lowercase subject, no em-dashes
+# the body says what the change is: not empty, no em-dashes, no co-authored lines
+# pull_request, not pull_request_target: reading the pull request needs no base branch privileges
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  pull-requests: read
+
+jobs:
+  title:
+    name: Conventional title
+    runs-on: ubuntu-latest
+    steps:
+      - uses: amannn/action-semantic-pull-request@v6
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          subjectPattern: ^(?![A-Z][a-z]*(\s|$)).+$
+          subjectPatternError: |
+            the subject "{subject}" of "{title}" starts with a capital: write it in lowercase, except for names
+      - name: No em-dashes
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          if printf '%s' "$TITLE" | grep -q '—'; then
+            echo "::error::the title has an em-dash: use a colon, a comma or parentheses"
+            exit 1
+          fi
+
+  body:
+    name: PR body
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lint the body
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          failed=0
+          if [ -z "$(printf '%s' "$BODY" | tr -d '[:space:]')" ]; then
+            echo "::error::the body is empty: say what the change is and why"
+            failed=1
+          fi
+          if printf '%s' "$BODY" | grep -q '—'; then
+            echo "::error::the body has an em-dash: use a colon, a comma or parentheses"
+            failed=1
+          fi
+          if printf '%s' "$BODY" | grep -qi '^co-authored-by:'; then
+            echo "::error::the body has a co-authored-by line: take it out"
+            failed=1
+          fi
+          exit $failed
