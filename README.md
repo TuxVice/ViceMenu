@@ -1,7 +1,7 @@
 # ViceMenu for Linux
 
 The mod menu for GTA VI on Linux. This is a native Linux build of ViceMenu, the menu that comes with
-[ViceHook](https://github.com/0x000NULL/vicehook) 0.38.0, as a plugin of ViceHook for Linux, which runs under PengVIn.
+[ViceHook](https://github.com/0x000NULL/vicehook) 0.38.0, as a plugin of [ViceHook for Linux](https://github.com/TuxVice/ViceHook), which runs under PengVIn.
 
 `ViceMenu.so` has every page of the Windows menu that ViceHook for Linux can back: player, weapons, vehicles,
 spawning, the garage, teleports, time, weather, world, keys, hotkeys, profiles and 13 languages. It also runs Lua mods
@@ -12,7 +12,7 @@ with their menu pages, and installs, switches off and removes mods without leavi
 
 - x86-64 Linux, with PengVIn and ViceHook for Linux 0.38.0 installed
 - To build: CMake 3.21+, a C++20 compiler (GCC 12+ or Clang 16+), and Ninja or Make
-- The [ViceLua for Linux](../ViceLua) source tree, which ViceMenu shares its Lua host with. By default the build
+- The [ViceLua for Linux](https://github.com/TuxVice/ViceLua) source tree, which ViceMenu shares its Lua host with. By default the build
   looks for it at `../ViceLua`
 - The ViceHook for Linux SDK. By default the build looks for it at `../ViceHook/dist/sdk`, where
   `cmake --install build --prefix dist` in ViceHook puts it
