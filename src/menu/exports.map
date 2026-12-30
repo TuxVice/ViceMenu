@@ -1,0 +1,8 @@
+/* what a plugin shows ViceHook: its load hook, and the mod whose code runs for ViceHook's fault lines */
+{
+  global:
+    ViceHookOnLoad;
+    vicehookRunningMod;
+  local:
+    *;
+};
